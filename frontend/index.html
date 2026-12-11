@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>GST Invoice Extractor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>GST Invoice Extractor</h1>
+    <p class="subtitle">Upload a photo/scan of an invoice — it'll pull out the structured fields automatically.</p>
+
+    <div class="upload-box">
+      <input type="file" id="fileInput" accept="image/*" />
+      <button id="extractBtn">Extract</button>
+      <span id="status"></span>
+    </div>
+
+    <div id="result" class="result-box" style="display:none;">
+      <h2>Extracted Fields</h2>
+      <table id="resultTable"></table>
+    </div>
+
+    <h2>Past Invoices</h2>
+    <table id="historyTable">
+      <thead>
+        <tr>
+          <th>ID</th><th>Vendor</th><th>GSTIN</th><th>Invoice #</th><th>Date</th>
+          <th>Taxable</th><th>Tax</th><th>Total</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
