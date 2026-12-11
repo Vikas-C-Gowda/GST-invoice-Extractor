@@ -33,7 +33,7 @@ No build step needed. Just open `frontend/index.html` directly in your browser
 
 Upload a clear photo of an invoice and click Extract.
 
-## How it works (for your resume writeup)
+## How it works 
 
 1. **OCR** (`pytesseract`) converts the image to raw text — this step is "dumb" text
    extraction, no understanding of structure.
@@ -45,7 +45,7 @@ Upload a clear photo of an invoice and click Extract.
    this from a naive LLM wrapper.
 4. **SQLite storage** keeps a history of every processed invoice.
 
-## Next milestones (whenever you have time)
+## Next milestones
 
 - **Stop Point 2:** add an editable review UI so a human can correct flagged fields
   (right now they're just displayed, not editable) + basic GSTIN format validation.
